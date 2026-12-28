@@ -11,7 +11,7 @@
 
 ```bash
 #!/bin/bash
-# Info: https://github.com/Tyrrrz/DiscordChatExporter/blob/prime/.docs
+# Info: https://github.com/jdh-lololosha/DiscordChatExporter-ru/blob/main/.docs
 
 TOKEN=tokenhere
 CHANNELID=channelhere

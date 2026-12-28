@@ -4,6 +4,7 @@ public enum Language
 {
     System,
     English,
+    Russian,
     Ukrainian,
     German,
     French,

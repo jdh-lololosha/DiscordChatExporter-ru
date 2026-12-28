@@ -13,8 +13,8 @@ public class UpdateService(SettingsService settingsService) : IDisposable
         OperatingSystem.IsWindows() && StartOptions.Current.IsAutoUpdateAllowed
             ? new UpdateManager(
                 new GithubPackageResolver(
-                    "Tyrrrz",
-                    "DiscordChatExporter",
+                    "jdh-lololosha",
+                    "DiscordChatExporter-ru",
                     // Examples:
                     // DiscordChatExporter.win-arm64.zip
                     // DiscordChatExporter.win-x64.zip

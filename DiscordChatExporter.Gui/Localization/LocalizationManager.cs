@@ -40,12 +40,14 @@ public partial class LocalizationManager : ObservableObject, IDisposable
             Language.System =>
                 CultureInfo.CurrentUICulture.ThreeLetterISOLanguageName.ToLowerInvariant() switch
                 {
+                    "rus" => RussianLocalization,
                     "ukr" => UkrainianLocalization,
                     "deu" => GermanLocalization,
                     "fra" => FrenchLocalization,
                     "spa" => SpanishLocalization,
                     _ => EnglishLocalization,
                 },
+            Language.Russian => RussianLocalization,
             Language.Ukrainian => UkrainianLocalization,
             Language.German => GermanLocalization,
             Language.French => FrenchLocalization,

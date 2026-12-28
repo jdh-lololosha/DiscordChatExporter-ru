@@ -74,7 +74,7 @@ public partial class GuideCommand : ICommand
         using (console.WithForegroundColor(ConsoleColor.DarkCyan))
         {
             console.Output.WriteLine(
-                "https://github.com/Tyrrrz/DiscordChatExporter/blob/prime/.docs"
+                "https://github.com/jdh-lololosha/DiscordChatExporter-ru/blob/main/.docs"
             );
         }
 

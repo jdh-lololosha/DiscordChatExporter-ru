@@ -42,7 +42,7 @@ public partial class LocalizationManager
                 *  Ваш бот повинен мати включений **Message Content Intent** для читання повідомлень
                 """,
             [nameof(TokenHelpText)] =
-                "Якщо у вас є запитання або проблеми, зверніться до [документації](https://github.com/Tyrrrz/DiscordChatExporter/tree/prime/.docs)",
+                "Якщо у вас є запитання або проблеми, зверніться до [документації](https://github.com/jdh-lololosha/DiscordChatExporter-ru/tree/main/.docs)",
             // Settings
             [nameof(SettingsTitle)] = "Налаштування",
             [nameof(ThemeLabel)] = "Тема",
